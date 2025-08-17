@@ -1,7 +1,7 @@
 # 🌱 Fertilizantes del Aprendizaje en tu Jardín Encantado
 
 ## 🧙‍♀️ Nombre del Aprendiz:
-_Tu nombre mágico aquí_
+Briseida Cruz
 
 ---
 
@@ -17,6 +17,7 @@ Completa tu exploración sobre los siguientes hechizos educativos:
 
 1. 🎮 **Gamificación**
    - ¿Cómo activa la motivación?
+   - fsdfasdfasd
    - Ejemplo de aplicación real (otro jardín encantado):
    - ¿Qué ventajas observas?
 
